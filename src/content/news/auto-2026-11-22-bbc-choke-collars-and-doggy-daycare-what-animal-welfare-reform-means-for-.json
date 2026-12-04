@@ -3,7 +3,7 @@
   "outlet": "BBC",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HbW0zN2t2RTZBMDNFU2l3SHo0VVdybUxNMndQZ3lBOHRGQkdVSVRjR2VVOUdRcnVyX19ZSWhZN01WTjlhTFhLUWZKbFFDM2hMVGZxQTlISEpiYWM?oc=5",
   "publishedDate": "2026-11-22",
-  "summary": "Choke collars and doggy daycare - what animal welfare reform means for you BBC",
+  "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
   "campaignIds": [
     "sentience-statute"
   ],
@@ -11,7 +11,7 @@
     "law reform"
   ],
   "automated": true,
-  "fetchedAt": "2026-12-04T08:01:21.047Z",
+  "fetchedAt": "2026-12-04T20:58:31.195Z",
   "relevanceScore": 40,
   "reviewStatus": "review-needed"
 }

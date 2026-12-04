@@ -3,7 +3,7 @@
   "outlet": "BBC",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aM0YxT29mMkVXR3U1YUVPY25ONDNjRUp1cy1mRE42ZndyTE1zb0pYdmM5UWRDMEpxNnRmZmFQZTBPeXhWMnNFWENTLUJQXzNyV2Fad25vOWh6VDg?oc=5",
   "publishedDate": "2026-11-16",
-  "summary": "Arley abattoir worker sentenced for walking on sheep BBC",
+  "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
   "campaignIds": [
     "sentience-statute"
   ],
@@ -11,7 +11,7 @@
     "farmed animals"
   ],
   "automated": true,
-  "fetchedAt": "2026-12-04T08:01:21.047Z",
+  "fetchedAt": "2026-12-04T20:58:31.195Z",
   "relevanceScore": 46,
   "reviewStatus": "review-needed"
 }
