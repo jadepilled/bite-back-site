@@ -3,7 +3,7 @@
   "outlet": "BBC",
   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XZklTMVV2dXVCci12cUdFT05OVXRJeTNJLUFBdG9yZkxjeEpmYnNVaGhmODNXTGxDcUhJWDZERmFCTUxhY2NoNjJPcmpHbVM3c3hScUV4VnNDSms?oc=5",
   "publishedDate": "2026-11-29",
-  "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+  "summary": "Six white rhinos arrive at wildlife park BBC",
   "campaignIds": [
     "sentience-statute"
   ],
@@ -11,7 +11,7 @@
     "wildlife"
   ],
   "automated": true,
-  "fetchedAt": "2027-01-01T20:01:03.863Z",
+  "fetchedAt": "2027-01-02T06:44:09.195Z",
   "relevanceScore": 25,
   "reviewStatus": "review-needed"
 }
